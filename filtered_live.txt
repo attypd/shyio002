@@ -1,1 +1,12 @@
-<html><body><script type="text/javascript" src="/aes.js" ></script><script>function toNumbers(d){var e=[];d.replace(/(..)/g,function(d){e.push(parseInt(d,16))});return e}function toHex(){for(var d=[],d=1==arguments.length&&arguments[0].constructor==Array?arguments[0]:arguments,e="",f=0;f<d.length;f++)e+=(16>d[f]?"0":"")+d[f].toString(16);return e.toLowerCase()}var a=toNumbers("f655ba9d09a112d4968c63579db590b4"),b=toNumbers("98344c2eee86c3994890592585b49f80"),c=toNumbers("916540bc4232a0106bb6f25ec2774ebd");document.cookie="__test="+toHex(slowAES.decrypt(c,2,a,b))+"; max-age=21600; expires=Thu, 31-Dec-37 23:55:55 GMT; path=/"; location.href="https://gc.gt.tc/o/i/hsj.txt?i=2";</script><noscript>This site requires Javascript to work, please enable Javascript in your browser or use a browser with Javascript support</noscript></body></html>
+港澳台频道,#genre#
+翡翠台,http://example.com/tvb_jade.m3u8
+无线新闻,http://example.com/tvb_news.m3u8
+凤凰中文,http://example.com/phoenix_chinese.m3u8
+中视新闻,http://example.com/ctv_news.m3u8
+
+国际频道,#genre#
+新传媒8频道,http://example.com/ch8.m3u8
+
+娱乐影剧,#genre#
+天映频道,http://example.com/celestial.m3u8
+极限电影台,http://example.com/xtreme.m3u8
